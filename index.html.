@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Fruit Market - Abhimanyusingh</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f9f9f9;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#1b5e20;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.container{
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+button{
+    background:#43a047;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#2e7d32;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Fresh Fruit Market</h1>
+<p>Owner: Abhimanyusingh</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Fruits</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" alt="Apple">
+<h3>Fresh Apples</h3>
+<p>₹120 per Kg</p>
+<button onclick="alert('Order Placed Successfully!')">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574226516831-e1dff420e8f8" alt="Banana">
+<h3>Sweet Bananas</h3>
+<p>₹60 per Dozen</p>
+<button onclick="alert('Order Placed Successfully!')">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580910051074-3eb694886505" alt="Orange">
+<h3>Juicy Oranges</h3>
+<p>₹80 per Kg</p>
+<button onclick="alert('Order Placed Successfully!')">Buy Now</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 Fresh Fruit Market | Owner: Abhimanyusingh
+</footer>
+
+</body>
+</html>
